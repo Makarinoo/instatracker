@@ -1,0 +1,15 @@
+# Données personnelles : ne jamais publier
+data/
+data-demo/
+*.db
+*.db-shm
+*.db-wal
+session.json
+browser-profile/
+logs/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#6D5EF6">
+  <meta name="referrer" content="no-referrer">
+  <title>InstaTracker</title>
+  <link rel="icon" type="image/svg+xml" href="/static/img/logo.svg">
+  <link rel="stylesheet" href="/static/css/app.css">
+  <script type="module" src="/static/js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#/">Aller au contenu</a>
+  <div id="app" class="app">
+    <aside id="sidebar" class="sidebar"></aside>
+    <div class="content">
+      <div id="banners" class="banners"></div>
+      <header id="topbar" class="topbar"></header>
+      <main id="main" class="main" tabindex="-1">
+        <div class="boot">
+          <img src="/static/img/logo.svg" alt="" width="48" height="48">
+          <p>Chargement…</p>
+        </div>
+      </main>
+    </div>
+    <nav id="tabbar" class="tabbar" aria-label="Navigation"></nav>
+  </div>
+  <div id="modal-root"></div>
+  <div id="toast-root" class="toasts" aria-live="polite"></div>
+  <noscript>
+    <p class="noscript">InstaTracker a besoin de JavaScript pour fonctionner.</p>
+  </noscript>
+</body>
+</html>
